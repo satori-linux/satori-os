@@ -5,8 +5,8 @@ Based on Fedora. ARM-first vision, x86 today.
 
 ## What is Satori?
 
-Satori (悟り) is the Zen Buddhist concept of sudden clarity —
-the moment everything clicks and just works. That's the 
+Satori (悟り) is the Zen Buddhist concept of sudden clarity, where
+everything clicks and just works. That's the 
 experience we're building toward.
 
 A Linux distribution that gets out of your way. Ships with 
@@ -25,10 +25,10 @@ Early development. Not ready for daily use yet.
 
 ## Roadmap
 
-**Phase 1 (Now):** x86 image — getting the identity, 
+**Phase 1 (Now):** x86 image -> getting the identity, 
 defaults, and experience layer right.
 
-**Phase 2:** ARM port — focusing on the seamless out of the box experience on ARM Laptops.
+**Phase 2:** ARM port -> focusing on the seamless out of the box experience on ARM Laptops.
 
 ## Goals
 

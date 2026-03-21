@@ -11,7 +11,7 @@ experience we're building toward.
 
 A Linux distribution that gets out of your way. Ships with 
 sane defaults, Flathub enabled out of the box, and a focus 
-on the developer experience that other distros overlook.
+on the developer experience.
 
 ## Status
 
